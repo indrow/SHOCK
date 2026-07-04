@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use this software, or methods/results derived from it, please cite ALL of the works below."
+title: "SHOCK: GPU finite-volume solver for hyperbolic conservation laws with Hermite/TENO reconstruction"
+type: software
+authors:
+  - given-names: Indra
+    family-names: Wibisono
+    email: indrawibisono@alumni.ui.ac.id
+license: "PolyForm Noncommercial-1.0.0"
+license-url: "https://polyformproject.org/licenses/noncommercial/1.0.0"
+keywords:
+  - computational fluid dynamics
+  - compressible flow
+  - Euler equations
+  - TENO
+  - Hermite WENO
+  - shock-capturing
+  - finite-volume
+  - CUDA
+preferred-citation:
+  type: article
+  title: "Fifth-Order Hermite Targeted Essentially Non-oscillatory Schemes for Hyperbolic Conservation Laws"
+  authors:
+    - given-names: Indra
+      family-names: Wibisono
+    - family-names: Yanuar
+    - given-names: E. A.
+      family-names: Kosasih
+  journal: "Journal of Scientific Computing"
+  year: 2021
+  doi: "10.1007/s10915-021-01485-0"
+references:
+  - type: article
+    title: "An Alternative Smoothness Measure Formulation of Targeted ENO Schemes for Compressible Flow Simulation"
+    authors:
+      - given-names: Indra
+        family-names: Wibisono
+      - given-names: E. A.
+        family-names: Kosasih
+      - family-names: Yanuar
+    journal: "International Journal of Applied Mathematics"
+    volume: 34
+    issue: 3
+    year: 2021
+    url: "https://www.diogenes.bg/ijam/contents/2021-34-3/10/10.pdf"
+  - type: article
+    title: "Hybrid Hermite TENO Scheme with a Simple Smoothness Indicator for Compressible Flow Simulations"
+    authors:
+      - given-names: Indra
+        family-names: Wibisono
+      - family-names: Yanuar
+      - family-names: Gunawan
+    journal: "Results in Applied Mathematics"
+    volume: 13
+    year: 2022
+    doi: "10.1016/j.rinam.2021.100234"

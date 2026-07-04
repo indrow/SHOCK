@@ -1,0 +1,13 @@
+cpu-based/
+
+__pycache__/
+*.pyc
+
+.vscode/
+.claude/
+
+build/
+
+output/
+
+CLAUDE.md
